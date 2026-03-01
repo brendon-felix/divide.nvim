@@ -8,6 +8,7 @@ generator.subheader = function(config)
 	local char = config.char
 	local language = vim.treesitter.get_parser(0):lang()
 	local language_config = config.languages[language]
+	language_config = language_config or config.default
 	local line_start = language_config.line_start
 	local line_end = language_config.line_end
 
